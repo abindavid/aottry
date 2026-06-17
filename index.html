@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attack on Titan</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial,sans-serif;
+            background:url("https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=1920");
+            background-size:cover;
+            background-attachment:fixed;
+            color:white;
+            text-align:center;
+        }
+
+        .overlay{
+            background:rgba(0,0,0,0.7);
+            min-height:100vh;
+            padding:50px;
+        }
+
+        h1{
+            font-size:60px;
+            margin-bottom:20px;
+        }
+
+        p{
+            font-size:20px;
+            margin-bottom:40px;
+        }
+
+        .gallery{
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            gap:30px;
+        }
+
+        .card{
+            background:rgba(255,255,255,0.1);
+            padding:15px;
+            border-radius:15px;
+            transition:0.5s;
+        }
+
+        .card:hover{
+            transform:scale(1.08);
+        }
+
+        .card img{
+            width:300px;
+            height:400px;
+            object-fit:cover;
+            border-radius:10px;
+        }
+
+        h2{
+            margin-top:15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<h1>⚔ ATTACK ON TITAN ⚔</h1>
+
+<p>Humanity's last stand against the Titans.</p>
+
+<div class="gallery">
+
+<div class="card">
+<img src="eren.jpg">
+<h2>Eren Yeager</h2>
+</div>
+
+<div class="card">
+<img src="mikasa.jpg">
+<h2>Mikasa Ackerman</h2>
+</div>
+
+<div class="card">
+<img src="armin.jpg">
+<h2>Armin Arlert</h2>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
